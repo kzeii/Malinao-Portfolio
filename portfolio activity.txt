@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+ 
+   <head>
+    <title>Portfolio</title>
+    </head>
+
+     <body>
+            <img src="" alt="Profile" width="200" height="200">
+            <h1>Name: Leonard John Malinao</h1>
+            <p>Age: 20</p>
+            <hr>
+            <ul>
+             
+               <li>playing basketball</li>
+               <li>playing online games</li>
+               <li>playing basketball</li>
+           </ul>
+           <p>
+           <a href="mailto:leonardjohnmalinao7@gmail.com">Send an email</a>
+           </p>
+           <form>
+           <label for="name">Full name:</label><br><br>
+           <input type="text" id="name" name="name"><br><br>
+           <label for="Email">Email:</label><br><br>
+           <input type="text" id="Email" name="Email"><br><br>
+
+           <textarea rows="4" cols="50">Enter your text here...</textarea><br><br>
+
+           <input type="submit" value="Submit">
+
+</form>
+</html>
